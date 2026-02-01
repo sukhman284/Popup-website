@@ -1,0 +1,47 @@
+/* Style the popup container */
+#popup {
+    width: 300px;
+    padding: 20px;
+    background-color: #B89AC9;
+    border: 2px solid #501F5B;
+    border-radius: 10px;
+    text-align: center;   /* center text and buttons */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 4px 8px #B89AC9(0,0,0,0.2);
+    font-family: Arial, sans-serif;
+
+    display: flex;        /* make popup a flex container */
+    flex-direction: column; /* stack text/GIF then buttons */
+    align-items: center;   /* center children horizontally */
+    gap: 15px;            /* spacing between elements */
+}
+#popup-text {
+    color: #501F5B;
+}
+body {
+    background-color: #8F7AB8;
+}
+#popup-buttons {
+    display: flex;
+    justify-content: center;  /* center buttons under text */
+    gap: 10px;                /* spacing between buttons */
+    width: 100%;
+}
+button {
+    background-color: #794C9E; /* button background */
+    color: #F9CBDF;              /* text color */
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#popup-gif {
+    max-width: 100%;
+    max-height: 200px;
+    display: block;
+    margin: 0 auto;
+}
